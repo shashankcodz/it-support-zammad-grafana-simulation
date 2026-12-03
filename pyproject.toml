@@ -1,0 +1,14 @@
+[project]
+name = "it-support-simulation"
+version = "0.1.0"
+description = "End-to-end IT support simulation using Zammad, automated Python ticket triage, and Grafana SLA compliance dashboards."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.0",
+    "psycopg[binary]>=3.2.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

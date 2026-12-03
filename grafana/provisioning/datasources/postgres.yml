@@ -1,0 +1,18 @@
+apiVersion: 1
+
+datasources:
+  - name: SupportMetricsPostgres
+    uid: support_metrics_pg
+    type: postgres
+    access: proxy
+    url: metrics-db:5432
+    user: ${METRICS_DB_USER}
+    secureJsonData:
+      password: ${METRICS_DB_PASSWORD}
+    jsonData:
+      database: ${METRICS_DB_NAME}
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+    isDefault: true
+    editable: true
